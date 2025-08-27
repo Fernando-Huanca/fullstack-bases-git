@@ -1,4 +1,9 @@
 1. #Inicializar el repositorio
+### Presentarse ante git
+...
+git config --global user.name "nombre"
+git config --global user.email fernando@gmail.com
+...
 ...
 git init
 git add index.html index2.html
